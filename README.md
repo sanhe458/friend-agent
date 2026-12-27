@@ -97,7 +97,6 @@ node src/index.ts --cli    # 起本地 CLI 通道，手动聊天
 
 ## 许可证
 
-本项目采用 [MITNC-1.0](./LICENSE)（MIT + No Claude）发布，SPDX 标识 `LicenseRef-MITNC-1.0`。
+本项目基于 [MIT](./LICENSE)（MIT License）发布，SPDX 标识 `MIT`。
 
-- 除 Anthropic 及其关联方外，权利与 MIT 相同：可学习、修改、分发、商用。
-- Anthropic 及其关联方不在授权范围内，不得使用本项目。
+- 学习、修改、分发、商用均可，保留版权与许可声明即可。
