@@ -97,7 +97,7 @@ node src/index.ts --cli    # 起本地 CLI 通道，手动聊天
 
 ## 许可证
 
-本项目基于 [AGPL-3.0](./LICENSE)（GNU Affero 通用公共许可证第 3 版）发布，SPDX 标识 `AGPL-3.0-only`。
+本项目采用 [MITNC-1.0](./LICENSE)（MIT + No Claude）发布，SPDX 标识 `LicenseRef-MITNC-1.0`。
 
-- 学习、修改、自用：完全自由。
-- 修改版若对外分发（含作为网络服务托管给他人用），需以同一许可证开放对应源码（AGPL 第 13 条「远程网络交互」：公开可达服务器上跑的修改版，须向其用户提供源码获取途径，如面板里的「源码」链接指向本仓库）。
+- 除 Anthropic 及其关联方外，权利与 MIT 相同：可学习、修改、分发、商用。
+- Anthropic 及其关联方不在授权范围内，不得使用本项目。
